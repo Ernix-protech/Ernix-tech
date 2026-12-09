@@ -1,3 +1,4 @@
 -- Supabase review backend removed.
--- Reviews are now managed directly inside index.html as a static review.
--- Re-add a database only when you deliberately choose to collect public submissions.
+-- Approved review: add approved entries directly to index.html.
+-- Pending reviews are emailed to serahhamsworth@gmail.com.
+-- FormSubmit requires activation by confirming the first email sent to that address.
