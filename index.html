@@ -21,11 +21,12 @@
     .faq-container{max-width:900px;margin:auto}.faq-item{margin-bottom:12px;background:#09131e;border:1px solid #1a344b;border-radius:10px}.faq-question{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 22px;border:0;background:transparent;color:#fff;font:700 1rem Arial;text-align:left;cursor:pointer}.faq-answer{max-height:0;overflow:hidden;padding:0 22px;color:#9eacb8;transition:.3s}.faq-item.active .faq-answer{max-height:250px;padding:0 22px 20px}.faq-item.active .faq-icon{transform:rotate(45deg)}
     #contact{background:radial-gradient(circle at 50% 0%,#005ab414,transparent 45%)}.contact-grid{max-width:1000px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:22px}.contact-card{padding:28px;background:#09131e;border:1px solid var(--line);border-radius:12px}.contact-card h3{margin-bottom:12px}.contact-card p{color:var(--muted);margin-bottom:12px}.contact-link{display:inline-block;color:#58b1ff;text-decoration:none;font-weight:800;margin:5px 12px 5px 0}
     footer{padding:45px 7% 25px;background:#02060c;border-top:1px solid #16314b;text-align:center}footer h2{font-size:1.2rem;letter-spacing:1.5px;margin-bottom:8px}footer h2 span{color:var(--blue2)}footer p{color:#8e9daa;font-size:.9rem;margin:5px}.footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin:18px 0}.footer-links a{color:#aebbc7;text-decoration:none;font-size:.9rem}.notice{font-size:.78rem!important;color:#718293!important;margin-top:18px}
+    .language-select{padding:8px 10px;border:1px solid var(--blue2);border-radius:6px;background:#030811;color:#fff;font-weight:700}
     @media(max-width:1050px){.services-grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:760px){.navbar{padding:13px 5%}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;padding:18px 5%;background:#030811;border-bottom:1px solid #16314b}.nav-links.open{display:flex;flex-direction:column}.hero{grid-template-columns:1fr}.hero-art{min-height:280px}.trust-bar{grid-template-columns:1fr}.services-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.reviews-layout{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
-  <header class="navbar"><a class="nav-logo" href="#home">ERNIX<span>-PROTECH</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links" id="navLinks"><a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#about">ABOUT</a><a href="#reviews">REVIEWS</a><a href="#faqs">FAQS</a><a class="nav-contact" href="#contact">CONTACT</a></nav></header>
+  <header class="navbar"><a class="nav-logo" href="#home">ERNIX<span>-PROTECH</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links" id="navLinks"><a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#about">ABOUT</a><a href="#reviews">REVIEWS</a><a href="#faqs">FAQS</a><a class="nav-contact" href="#contact">CONTACT</a><select class="language-select" id="languageSelect" aria-label="Choose language"><option value="en">English</option><option value="es">Español</option></select></nav></header>
   <main>
     <section class="hero" id="home"><div class="hero-content"><p class="hero-label">DIGITAL INVESTIGATION &amp; EVIDENCE</p><h1>DIGITAL EVIDENCE.<br><span>REAL ANSWERS.</span></h1><p class="hero-text">Professional digital investigation and evidence documentation services designed to help you understand the facts, organize information, and move forward with greater clarity.</p><div class="hero-buttons"><a class="btn btn-primary" href="#contact">CONTACT US</a><a class="btn btn-outline" href="#services">OUR SERVICES</a></div></div><div class="hero-art" aria-label="Digital investigation technology illustration"><div class="circuit"><div class="core"><div class="core-mark"><div><strong>ERNIX</strong><small>PROTECH</small></div></div></div></div></div></section>
     <div class="trust-bar"><div class="trust-item"><span class="trust-icon">◈</span><div><h3>CONFIDENTIALITY</h3><p>Your privacy matters.</p></div></div><div class="trust-item"><span class="trust-icon">▣</span><div><h3>DETAILED REPORTS</h3><p>Clear, organized findings.</p></div></div><div class="trust-item"><span class="trust-icon">◷</span><div><h3>RESPONSIVE SUPPORT</h3><p>Clear communication.</p></div></div></div>
@@ -53,6 +54,105 @@
     <section id="contact"><p class="section-label">GET IN TOUCH</p><h2 class="section-title">Let's Talk About Your Situation.</h2><p class="section-description">Have questions or need professional assistance? Contact ERNIX-PROTECH.</p><div class="contact-grid"><div class="contact-card"><h3>Contact ERNIX-PROTECH</h3><a class="contact-link" href="mailto:ernixprotech1@gmail.com">✉ ernixprotech1@gmail.com</a><br><a class="contact-link" href="https://t.me/ernixprotech1" target="_blank" rel="noopener noreferrer">Telegram: t.me/ernixprotech1</a><br><a class="contact-link" href="https://wa.me/2340000000000">WhatsApp: Add your number</a></div><div class="contact-card"><h3>CONNECT WITH US</h3><p>Follow ERNIX-PROTECH for updates and information about digital evidence and documentation.</p>    <p><a class="contact-link" href="https://www.threads.com/@ernix_solution24?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener noreferrer">Threads: @ernix_solution24</a></p></div></div></section>
   </main>
   <footer><h2>ERNIX<span>-PROTECH</span></h2><p>Professional. Discreet. Detail-Oriented.</p><div class="footer-links"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#faqs">FAQs</a><a href="#contact">Contact</a></div><p>© <span id="year"></span> ERNIX-PROTECH. All Rights Reserved.</p><p class="notice">Only provide or request access to digital information you are legally authorized to access. No investigation outcome or data recovery is guaranteed.</p></footer>
-  <script>const menuToggle=document.getElementById('menuToggle');const navLinks=document.getElementById('navLinks');menuToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.textContent=open?'×':'☰';});document.querySelectorAll('.nav-links a').forEach(link=>link.addEventListener('click',()=>navLinks.classList.remove('open')));document.querySelectorAll('.faq-question').forEach(button=>button.addEventListener('click',()=>button.parentElement.classList.toggle('active')));document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script>
+    const menuToggle=document.getElementById('menuToggle');
+    const navLinks=document.getElementById('navLinks');
+    const languageSelect=document.getElementById('languageSelect');
+    const translations={
+      en:{
+        title:'ERNIX-PROTECH | Digital Investigation & Evidence Services',
+        description:'ERNIX-PROTECH — Digital investigation and evidence documentation services.',
+        nav:['HOME','SERVICES','ABOUT','REVIEWS','FAQS','CONTACT'],
+        hero:['DIGITAL INVESTIGATION & EVIDENCE','DIGITAL EVIDENCE.<br><span>REAL ANSWERS.</span>','Professional digital investigation and evidence documentation services designed to help you understand the facts, organize information, and move forward with greater clarity.','CONTACT US','OUR SERVICES'],
+        trustHeadings:['CONFIDENTIALITY','DETAILED REPORTS','RESPONSIVE SUPPORT'],
+        trustText:['Your privacy matters.','Clear, organized findings.','Clear communication.'],
+        services:['OUR SERVICES','Professional Investigations. Powerful Results.','Our services focus on digital information, documentation, analysis, and evidence organization for personal, business, and legal situations.'],
+        serviceTitles:['Digital Forensics','Infidelity Investigations','Data Recovery Assistance','Fraud Investigations','Legal Documentation'],
+        serviceDescriptions:['Review and documentation of relevant digital information from devices, files, applications, and online sources.','Discreet investigation and documentation relating to suspected relationship misconduct.','Assistance with locating and organizing relevant lost, deleted, or existing digital information.','Review and documentation of information relevant to suspected fraud, scams, and other digital misconduct.','Organized digital findings and documentation that may assist clients and their legal representatives.'],
+        about:['ABOUT ERNIX-PROTECH','Clarity When The Details Matter.','ERNIX-PROTECH provides digital investigation and evidence documentation services with an emphasis on discretion, organization, and attention to detail.','Situations involving relationships, suspected fraud, business disputes, or legal matters can leave people uncertain about what to believe or what to do next.','Our aim is to help clients organize relevant information so they can better understand the available facts and make informed decisions.','Every situation is different. We communicate clearly about the scope of a request, the information that may be reviewed, and any relevant limitations.'],
+        reviews:['CLIENT REVIEWS','Reviews & Recommendations','Approved feedback about communication, discretion, and digital evidence documentation. Client comments are shown in the language they were submitted.'],
+        reviewForm:['Submit a review','Your review will be sent privately to ERNIX-PROTECH. It will only appear publicly after approval.','Leave this field empty','Your name','Location (optional)','Rating','Your review','Enter your name','City, country','Tell us about your experience','Choose a rating','Excellent','Very good','Good','Fair','Poor','SEND FOR APPROVAL'],
+        faqs:['FREQUENTLY ASKED QUESTIONS',"Questions? We've Got Answers.",'Learn more about our digital investigation and evidence documentation services.',['What services does ERNIX-PROTECH provide?','How does a digital investigation work?','Is my information kept confidential?','Can evidence be used in court?'],['We provide digital forensics, infidelity investigations, data recovery assistance, fraud investigations, and legal documentation.','We first discuss your situation and determine the lawful scope of the request. We then organize relevant information and provide findings in a clear report.','We aim to treat client information sensitively and discreetly, subject to applicable law and the scope of the requested service.','Organized documentation may assist legal matters, but admissibility and use in court are determined by applicable law and legal professionals.']],
+        contact:['GET IN TOUCH',"Let's Talk About Your Situation.",'Have questions or need professional assistance? Contact ERNIX-PROTECH.','Contact ERNIX-PROTECH','CONNECT WITH US','Follow ERNIX-PROTECH for updates and information about digital evidence and documentation.','WhatsApp: Add your number','Threads: @ernix_solution24'],
+        footer:['Professional. Discreet. Detail-Oriented.',['Home','Services','About','FAQs','Contact'],'Only provide or request access to digital information you are legally authorized to access. No investigation outcome or data recovery is guaranteed.','All Rights Reserved.'],
+        menuLabel:'Open navigation',languageLabel:'Choose language'
+      },
+      es:{
+        title:'ERNIX-PROTECH | Investigación Digital y Servicios de Evidencia',
+        description:'ERNIX-PROTECH — Servicios de investigación digital y documentación de evidencias.',
+        nav:['INICIO','SERVICIOS','NOSOTROS','OPINIONES','PREGUNTAS','CONTACTO'],
+        hero:['INVESTIGACIÓN DIGITAL Y EVIDENCIA','EVIDENCIA DIGITAL.<br><span>RESPUESTAS REALES.</span>','Servicios profesionales de investigación digital y documentación de evidencias para ayudarle a comprender los hechos, organizar la información y avanzar con mayor claridad.','CONTÁCTENOS','NUESTROS SERVICIOS'],
+        trustHeadings:['CONFIDENCIALIDAD','INFORMES DETALLADOS','ATENCIÓN ÁGIL'],
+        trustText:['Su privacidad es importante.','Hallazgos claros y organizados.','Comunicación clara.'],
+        services:['NUESTROS SERVICIOS','Investigaciones profesionales. Resultados útiles.','Nuestros servicios se centran en información digital, documentación, análisis y organización de evidencias para situaciones personales, empresariales y legales.'],
+        serviceTitles:['Informática forense','Investigaciones de infidelidad','Asistencia para recuperar datos','Investigaciones de fraude','Documentación legal'],
+        serviceDescriptions:['Revisión y documentación de información digital relevante de dispositivos, archivos, aplicaciones y fuentes en línea.','Investigación discreta y documentación relacionada con sospechas de conducta indebida en una relación.','Ayuda para localizar y organizar información relevante perdida, eliminada o existente.','Revisión y documentación de información relacionada con sospechas de fraude, estafas y otras conductas indebidas digitales.','Hallazgos digitales organizados y documentación que pueden ayudar a clientes y sus representantes legales.'],
+        about:['SOBRE ERNIX-PROTECH','Claridad cuando los detalles importan.','ERNIX-PROTECH ofrece servicios de investigación digital y documentación de evidencias con énfasis en la discreción, la organización y la atención al detalle.','Las situaciones relacionadas con relaciones, sospechas de fraude, disputas empresariales o asuntos legales pueden generar dudas sobre qué creer o qué hacer.','Nuestro objetivo es ayudar a organizar información relevante para comprender mejor los hechos disponibles y tomar decisiones informadas.','Cada situación es diferente. Explicamos claramente el alcance de cada solicitud, la información que se puede revisar y las limitaciones pertinentes.'],
+        reviews:['OPINIONES DE CLIENTES','Opiniones y recomendaciones','Comentarios aprobados sobre comunicación, discreción y documentación de evidencias digitales. Las opiniones se muestran en el idioma en que fueron enviadas.'],
+        reviewForm:['Enviar una opinión','Su opinión se enviará de forma privada a ERNIX-PROTECH. Solo se publicará después de su aprobación.','Deje este campo vacío','Su nombre','Ubicación (opcional)','Calificación','Su opinión','Escriba su nombre','Ciudad, país','Cuéntenos su experiencia','Elija una calificación','Excelente','Muy bueno','Bueno','Regular','Deficiente','ENVIAR PARA APROBACIÓN'],
+        faqs:['PREGUNTAS FRECUENTES','¿Tiene preguntas? Tenemos respuestas.','Conozca nuestros servicios de investigación digital y documentación de evidencias.',['¿Qué servicios ofrece ERNIX-PROTECH?','¿Cómo funciona una investigación digital?','¿Se mantiene la confidencialidad de mi información?','¿Se pueden utilizar las evidencias en un juicio?'],['Ofrecemos informática forense, investigaciones de infidelidad, asistencia para recuperar datos, investigaciones de fraude y documentación legal.','Primero conversamos sobre su situación y determinamos el alcance legal de la solicitud. Luego organizamos la información relevante y presentamos los hallazgos en un informe claro.','Procuramos tratar la información de nuestros clientes con sensibilidad y discreción, conforme a la legislación aplicable y al alcance del servicio solicitado.','La documentación organizada puede ayudar en asuntos legales, pero la admisibilidad y el uso en juicio dependen de la legislación aplicable y de profesionales legales.']],
+        contact:['CONTÁCTENOS','Hablemos de su situación.','¿Tiene preguntas o necesita asistencia profesional? Contacte a ERNIX-PROTECH.','Contacte a ERNIX-PROTECH','SÍGANOS','Siga a ERNIX-PROTECH para recibir novedades e información sobre evidencias digitales y documentación.','WhatsApp: Añada su número','Threads: @ernix_solution24'],
+        footer:['Profesional. Discreto. Atento a los detalles.',['Inicio','Servicios','Nosotros','Preguntas frecuentes','Contacto'],'Proporcione o solicite acceso únicamente a información digital que esté autorizado legalmente a consultar. No se garantiza ningún resultado de investigación ni la recuperación de datos.','Todos los derechos reservados.'],
+        menuLabel:'Abrir navegación',languageLabel:'Elegir idioma'
+      }
+    };
+    function setText(selector,values,html=false){document.querySelectorAll(selector).forEach((element,index)=>{if(values[index]!==undefined){if(html){element.innerHTML=values[index];}else{element.textContent=values[index];}}});}
+    function setLanguage(language){
+      const t=translations[language]||translations.en;
+      document.documentElement.lang=language;
+      document.title=t.title;
+      document.querySelector('meta[name="description"]').content=t.description;
+      setText('#navLinks a',t.nav);
+      setText('.hero-label,.hero h1,.hero-text,.hero-buttons a',t.hero,true);
+      setText('.trust-item h3',t.trustHeadings);
+      setText('.trust-item p',t.trustText);
+      setText('#services .section-label,#services .section-title,#services .section-description',t.services);
+      setText('.service-card h3',t.serviceTitles);
+      setText('.service-card p',t.serviceDescriptions);
+      setText('#about .section-label,#about .section-title,.about-container p',t.about);
+      setText('#reviews .section-label,#reviews .section-title,#reviews > .section-description',t.reviews);
+      setText('.review-panel h3,.review-help,.honeypot label,#reviewName + label',t.reviewForm);
+      setText('label[for="reviewName"],label[for="reviewLocation"],label[for="reviewRating"],label[for="reviewText"]',t.reviewForm.slice(3,7));
+      document.querySelector('#reviewName').placeholder=t.reviewForm[7];
+      document.querySelector('#reviewLocation').placeholder=t.reviewForm[8];
+      document.querySelector('#reviewText').placeholder=t.reviewForm[9];
+      const ratingOptions=document.querySelectorAll('#reviewRating option');
+      ratingOptions[0].textContent=t.reviewForm[10];
+      ratingOptions[1].textContent=`★★★★★ — ${t.reviewForm[11]}`;
+      ratingOptions[2].textContent=`★★★★☆ — ${t.reviewForm[12]}`;
+      ratingOptions[3].textContent=`★★★☆☆ — ${t.reviewForm[13]}`;
+      ratingOptions[4].textContent=`★★☆☆☆ — ${t.reviewForm[14]}`;
+      ratingOptions[5].textContent=`★☆☆☆☆ — ${t.reviewForm[15]}`;
+      setText('.review-submit', [t.reviewForm[16]]);
+      setText('#faqs .section-label,#faqs .section-title,#faqs .section-description',t.faqs);
+      document.querySelectorAll('.faq-question').forEach((button,index)=>{button.firstChild.nodeValue=`${t.faqs[3][index]} `;});
+      setText('.faq-answer',t.faqs[4]);
+      setText('#contact .section-label,#contact .section-title,#contact .section-description',t.contact.slice(0,3));
+      setText('#contact .contact-card h3',t.contact.slice(3,5));
+      setText('#contact .contact-card:nth-child(2) > p:first-of-type',[t.contact[5]]);
+      const contactLinks=document.querySelectorAll('.contact-grid .contact-link');
+      contactLinks[2].textContent=t.contact[6];
+      contactLinks[3].textContent=t.contact[7];
+      document.querySelectorAll('.review-stars').forEach(stars=>{
+        const rating=(stars.textContent.match(/★/g)||[]).length;
+        stars.setAttribute('aria-label',language==='es'?`${rating} de 5 estrellas`:`${rating} out of 5 stars`);
+      });
+      setText('footer > p:nth-of-type(1)',[t.footer[0]]);
+      setText('.footer-links a',t.footer[1]);
+      document.querySelector('footer > p:nth-of-type(2)').textContent=`© ${new Date().getFullYear()} ERNIX-PROTECH. ${t.footer[3]}`;
+      setText('footer .notice',[t.footer[2]]);
+      menuToggle.setAttribute('aria-label',t.menuLabel);
+      languageSelect.setAttribute('aria-label',t.languageLabel);
+      languageSelect.value=language;
+      localStorage.setItem('ernix-language',language);
+    }
+    menuToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.textContent=open?'×':'☰';});
+    document.querySelectorAll('.nav-links a').forEach(link=>link.addEventListener('click',()=>navLinks.classList.remove('open')));
+    document.querySelectorAll('.faq-question').forEach(button=>button.addEventListener('click',()=>button.parentElement.classList.toggle('active')));
+    languageSelect.addEventListener('change',()=>setLanguage(languageSelect.value));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const savedLanguage=localStorage.getItem('ernix-language');
+    setLanguage(savedLanguage==='es'?'es':'en');
+  </script>
 </body>
 </html>
