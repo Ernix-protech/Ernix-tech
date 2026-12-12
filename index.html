@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -26,7 +26,7 @@
   </style>
 </head>
 <body>
-  <header class="navbar"><a class="nav-logo" href="#home">ERNIX<span>-PROTECH</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links" id="navLinks"><a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#about">ABOUT</a><a href="#reviews">REVIEWS</a><a href="#faqs">FAQS</a><a class="nav-contact" href="#contact">CONTACT</a><select class="language-select" id="languageSelect" aria-label="Choose language"><option value="en">English</option><option value="es">Español</option></select></nav></header>
+  <header class="navbar"><a class="nav-logo" href="#home">ERNIX<span>-PROTECH</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links" id="navLinks"><a href="#home">INICIO</a><a href="#services">SERVICIOS</a><a href="#about">NOSOTROS</a><a href="#reviews">OPINIONES</a><a href="#faqs">PREGUNTAS</a><a class="nav-contact" href="#contact">CONTACTO</a><select class="language-select" id="languageSelect" aria-label="Elegir idioma"><option value="en">English</option><option value="es" selected>Español</option></select></nav></header>
   <main>
     <section class="hero" id="home"><div class="hero-content"><p class="hero-label">DIGITAL INVESTIGATION &amp; EVIDENCE</p><h1>DIGITAL EVIDENCE.<br><span>REAL ANSWERS.</span></h1><p class="hero-text">Professional digital investigation and evidence documentation services designed to help you understand the facts, organize information, and move forward with greater clarity.</p><div class="hero-buttons"><a class="btn btn-primary" href="#contact">CONTACT US</a><a class="btn btn-outline" href="#services">OUR SERVICES</a></div></div><div class="hero-art" aria-label="Digital investigation technology illustration"><div class="circuit"><div class="core"><div class="core-mark"><div><strong>ERNIX</strong><small>PROTECH</small></div></div></div></div></div></section>
     <div class="trust-bar"><div class="trust-item"><span class="trust-icon">◈</span><div><h3>CONFIDENTIALITY</h3><p>Your privacy matters.</p></div></div><div class="trust-item"><span class="trust-icon">▣</span><div><h3>DETAILED REPORTS</h3><p>Clear, organized findings.</p></div></div><div class="trust-item"><span class="trust-icon">◷</span><div><h3>RESPONSIVE SUPPORT</h3><p>Clear communication.</p></div></div></div>
@@ -152,7 +152,7 @@
     languageSelect.addEventListener('change',()=>setLanguage(languageSelect.value));
     document.getElementById('year').textContent=new Date().getFullYear();
     const savedLanguage=localStorage.getItem('ernix-language');
-    setLanguage(savedLanguage==='es'?'es':'en');
+    setLanguage(savedLanguage==='en'?'en':'es');
   </script>
 </body>
 </html>
